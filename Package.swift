@@ -29,7 +29,7 @@ let package = Package(
 
         .package(
             url: "https://github.com/apple/swift-log.git",
-            from: "1.17.2"),
+            from: "1.18.0"),
 
         .package(
             url: "https://github.com/apple/swift-tools-support-core.git",
